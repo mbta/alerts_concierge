@@ -52,7 +52,7 @@ defmodule ConciergeSite.Mixfile do
       {:phoenix, "~> 1.7.25"},
       {:phoenix_ecto, "~> 4.0"},
       {:phoenix_html, "~> 3.0"},
-      {:phoenix_live_view, "~> 0.20.14"},
+      {:phoenix_live_view, "~> 1.2.15"},
       {:phoenix_pubsub, "~> 2.0"},
       {:phoenix_view, "~> 2.0"},
       {:plug, "~> 1.7"},
