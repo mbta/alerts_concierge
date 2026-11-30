@@ -67,7 +67,7 @@ defmodule ConciergeSite.Mixfile do
       {:diskusage_logger, "~> 0.2.0", only: :prod},
       {:ehmon, github: "mbta/ehmon", only: :prod},
       {:mjml, "~> 6.0.0"},
-      {:ueberauth_oidcc, "~> 0.3.3"},
+      {:ueberauth_oidcc, "~> 0.5.0"},
       {:ueberauth_oidcc, "~> 0.1"}
     ]
   end
