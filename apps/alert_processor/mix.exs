@@ -42,7 +42,7 @@ defmodule AlertProcessor.Mixfile do
   # Type `mix help deps` for examples and options.
   defp deps do
     [
-      {:bcrypt_elixir, "~> 3.0"},
+      {:bcrypt_elixir, "~> 4.0"},
       {:calendar, "~> 1.0.0"},
       {:con_cache, "~> 1.1.1"},
       {:ecto_sql, "~> 3.9"},
